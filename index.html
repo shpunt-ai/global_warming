@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoMeme — Спаси планету!</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌍 EcoMeme</div>
+    <nav>
+        <a href="#scene">Планета</a>
+        <a href="#generator">Мемы</a>
+        <a href="#mission">Миссия</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="scene">
+
+    <div class="hero-text">
+        <span class="tag">ЭКОЛОГИЯ МОЖЕТ БЫТЬ ВЕСЁЛОЙ</span>
+
+        <h1>
+            СПАСИ ПЛАНЕТУ.
+            <span>ЗАСМЕЙ ПРОБЛЕМУ!</span>
+        </h1>
+
+        <p>
+            Глобальное потепление — серьёзная проблема.
+            Но рассказывать о ней можно интересно!
+        </p>
+
+        <a href="#generator" class="main-button">
+            СОЗДАТЬ МЕМ ↓
+        </a>
+    </div>
+
+    <div class="planet-scene">
+
+        <div class="sun">☀️</div>
+
+        <div class="factory">
+            🏭
+            <span class="smoke">☁️</span>
+        </div>
+
+        <div class="earth">
+            <div class="earth-face">😰</div>
+            <div class="earth-label">SAVE ME!</div>
+        </div>
+
+        <div class="green-city">
+            🌳 🏡 🌲
+            <div>🌬️ ☀️</div>
+        </div>
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="planet-caption">
+            <span>ТВОЯ ПЛАНЕТА</span>
+            <strong>ЖДЁТ ТВОЕЙ ПОМОЩИ</strong>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="status">
+
+    <h2>💚 Здоровье планеты</h2>
+
+    <div class="health-bar">
+        <div class="health-fill" id="health"></div>
+    </div>
+
+    <p id="health-text">Состояние планеты: критическое...</p>
+
+    <button onclick="helpPlanet()">
+        🌱 ПОМОЧЬ ПЛАНЕТЕ
+    </button>
+
+</section>
+
+
+<section class="generator" id="generator">
+
+    <span class="tag">ТВОЯ ЭКОЛОГИЧЕСКАЯ СТУДИЯ</span>
+
+    <h2>🎨 Генератор мемов</h2>
+
+    <p>Выбери экологическую тему и создай свой мем!</p>
+
+    <select id="category">
+        <option value="all">🎲 Случайная тема</option>
+        <option value="trees">🌳 Посадка деревьев</option>
+        <option value="energy">☀️ Чистая энергия</option>
+        <option value="transport">🚲 Экологичный транспорт</option>
+        <option value="recycling">♻️ Переработка отходов</option>
+    </select>
+
+    <div class="meme-card" id="meme-card">
+
+        <div class="meme-emoji" id="meme-emoji">🌍</div>
+
+        <h3 id="meme-top">
+            Твоя планета ждёт...
+        </h3>
+
+        <p id="meme-bottom">
+            Нажми кнопку и создай первый мем!
+        </p>
+
+        <div class="meme-tip" id="meme-tip">
+            💡 Каждый маленький шаг важен!
+        </div>
+
+    </div>
+
+    <button class="generate-button" onclick="generateMeme()">
+        ✨ СОЗДАТЬ МЕМ
+    </button>
+
+    <button class="download-button" onclick="downloadMeme()">
+        📥 СКАЧАТЬ МЕМ
+    </button>
+
+</section>
+
+
+<section class="mission" id="mission">
+
+    <h2>🌱 5 способов помочь планете</h2>
+
+    <div class="mission-grid">
+
+        <div class="mission-card">
+            <span>🌳</span>
+            <h3>Сажай деревья</h3>
+            <p>Помогай восстанавливать леса.</p>
+        </div>
+
+        <div class="mission-card">
+            <span>♻️</span>
+            <h3>Перерабатывай</h3>
+            <p>Сортируй отходы и используй вещи повторно.</p>
+        </div>
+
+        <div class="mission-card">
+            <span>🚲</span>
+            <h3>Меньше выбросов</h3>
+            <p>Выбирай велосипед и общественный транспорт.</p>
+        </div>
+
+        <div class="mission-card">
+            <span>☀️</span>
+            <h3>Чистая энергия</h3>
+            <p>Поддерживай возобновляемую энергетику.</p>
+        </div>
+
+        <div class="mission-card">
+            <span>💧</span>
+            <h3>Береги ресурсы</h3>
+            <p>Экономь воду и электричество.</p>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h2>🌍 ECO MEME</h2>
+    <p>Будущее планеты зависит от наших действий.</p>
+    <p>© 2026 EcoMeme Project</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
